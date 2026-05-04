@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+.streamlit/secrets.toml
+house_knn.pkl
+house_rf.pkl
