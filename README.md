@@ -11,7 +11,7 @@ This repo contains the two pieces needed for the assignment:
 2. Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-vm.txt
 ```
 
 3. Create the model files:
@@ -31,6 +31,7 @@ uvicorn housing-predict:app --host=0.0.0.0 --port=8080
 ```bash
 mkdir -p .streamlit
 cp .streamlit/secrets.toml.example .streamlit/secrets.toml
+pip install -r requirements.txt
 streamlit run housing-streamlit-cloud.py
 ```
 
@@ -40,7 +41,7 @@ The sample secrets file points to `127.0.0.1`, which is useful for local testing
 
 1. Clone this repo to your VM.
 2. Create and activate a virtual environment.
-3. Run `pip install -r requirements.txt`.
+3. Run `pip install -r requirements-vm.txt`.
 4. Run `python housing-build-model.py`.
 5. Start the backend with:
 
